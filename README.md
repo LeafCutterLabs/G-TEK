@@ -1,10 +1,8 @@
-# G-TEK
-
-A hub for my game development projects.
-
-![Hopper TD three-lane battlefield](./screenshots/hopper-td.png)
+# G-TEK <sub>Hub for game development projects</sub>
 
 ## Hopper TD
+
+![Hopper TD three-lane battlefield](./screenshots/hopper-td.png)
 
 Round-based tower defense where both sides send units down three lanes.
 
@@ -12,9 +10,9 @@ Round-based tower defense where both sides send units down three lanes.
 
 ---
 
-![Two Cave Slam wrestlers grappling in the ring](./screenshots/cave-slam.jpg)
-
 ## Cave Slam
+
+![Two Cave Slam wrestlers grappling in the ring](./screenshots/cave-slam.jpg)
 
 Fantasy wrestling against the CPU or a friend on the same device.
 
@@ -22,9 +20,9 @@ Fantasy wrestling against the CPU or a friend on the same device.
 
 ---
 
-![First-person view of the Hex-Mex arena](./screenshots/hex-mex.jpg)
-
 ## Hex-Mex
+
+![First-person view of the Hex-Mex arena](./screenshots/hex-mex.jpg)
 
 Retro wizard arena shooter with multiplayer and an offline bot demo.
 
@@ -32,17 +30,17 @@ Retro wizard arena shooter with multiplayer and an offline bot demo.
 
 ---
 
-![Two Tanxx tanks in a maze arena](./screenshots/tanxx.png)
-
 ## Tanxx
+
+![Two Tanxx tanks in a maze arena](./screenshots/tanxx.png)
 
 Two-player browser tank duel with ricocheting shots and keyboard or gamepad controls.
 
 ---
 
-![Sandbox Card Table multiplayer lobby](./screenshots/sandbox-card-table.png)
-
 ## Sandbox Card Table
+
+![Sandbox Card Table multiplayer lobby](./screenshots/sandbox-card-table.png)
 
 An online multiplayer sandbox for prototyping and playtesting card games.
 
